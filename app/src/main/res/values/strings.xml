@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">NetBuffer</string>
+    <string name="offline_title">Sem conexão</string>
+    <string name="offline_message">Você está offline. Por favor, verifique sua conexão com a internet.</string>
+</resources>

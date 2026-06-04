@@ -1,0 +1,6 @@
+{
+  "name": "NetBuffer",
+  "description": "High-fidelity system packet delay simulation & network testing utility.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
